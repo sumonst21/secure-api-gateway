@@ -17,7 +17,7 @@
     "express-session": "^1.17.3",
     "express-winston": "^4.2.0",
     "helmet": "^6.0.0",
-    "http-proxy-middleware": "^2.0.6",
+    "http-proxy-middleware": "^4.1.1",
     "response-time": "^2.3.2",
     "winston": "^3.8.2"
   }
